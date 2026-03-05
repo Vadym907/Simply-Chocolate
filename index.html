@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simply Chocolate</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header class="header">
+        <img class="header_logo" src="./img/logo.png" alt="">
+        <nav class="header_nav">
+            <a class="header_nav--link" href="#">Home</a>
+            <a class="header_nav--link" href="#made">How it’s made?</a>
+            <a class="header_nav--link" href="#products">Our products</a>
+            <a class="header_nav--link" href="#top">Top sellers</a>
+            <a class="header_nav--link" href="#chocolate">Chocolate is loved</a>
+        </nav>
+        <div class="header_wrapper">
+            <svg class="header_wrapper--svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path class="header_wrapper--svg--path"
+                    d="M17 2H7C4.23858 2 2 4.23858 2 7V17C2 19.7614 4.23858 22 7 22H17C19.7614 22 22 19.7614 22 17V7C22 4.23858 19.7614 2 17 2Z"
+                    stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path class="header_wrapper--svg--path"
+                    d="M16 11.3701C16.1234 12.2023 15.9812 13.0523 15.5937 13.7991C15.2062 14.5459 14.5931 15.1515 13.8416 15.5297C13.0901 15.908 12.2384 16.0397 11.4077 15.906C10.5771 15.7723 9.80971 15.3801 9.21479 14.7852C8.61987 14.1903 8.22768 13.4229 8.09402 12.5923C7.96035 11.7616 8.09202 10.91 8.47028 10.1584C8.84854 9.40691 9.45414 8.7938 10.2009 8.4063C10.9477 8.0188 11.7977 7.87665 12.63 8.00006C13.4789 8.12594 14.2648 8.52152 14.8716 9.12836C15.4785 9.73521 15.8741 10.5211 16 11.3701Z"
+                    stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path class="header_wrapp class=" header_wrapper--svg
+                    d="M16 11.3701C16.1234 12.2023 15.9812 13.0523 15.5937 13.7991C15.2062 14.5459 14.5931 15.1515 13.8416 15.5297C13.0901 15.908 12.2384 16.0397 11.4077 15.906C10.5771 15.7723 9.80971 15.3801 9.21479 14.7852C8.61987 14.1903 8.22768 13.4229 8.09402 12.5923C7.96035 11.7616 8.09202 10.91 8.47028 10.1584C8.84854 9.40691 9.45414 8.7938 10.2009 8.4063C10.9477 8.0188 11.7977 7.87665 12.63 8.00006C13.4789 8.12594 14.2648 8.52152 14.8716 9.12836C15.4785 9.73521 15.8741 10.5211 16 11.3701Z"
+                    stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path class="header_wrapper--svg--path" d="M17.5 6.5H17.51" stroke="#111111" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                <path class="header_wrapper--svg--path" d="M17.5 6.5H17.51" stroke="#111111" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <svg class="header_wrapper--svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path class="header_wrapper--svg--path"
+                    d="M23 3.00005C22.0424 3.67552 20.9821 4.19216 19.86 4.53005C19.2577 3.83756 18.4573 3.34674 17.567 3.12397C16.6767 2.90121 15.7395 2.95724 14.8821 3.2845C14.0247 3.61176 13.2884 4.19445 12.773 4.95376C12.2575 5.71308 11.9877 6.61238 12 7.53005V8.53005C10.2426 8.57561 8.50127 8.18586 6.93101 7.39549C5.36074 6.60513 3.51032 4.72313 2.5 3.2845C2.5 3.2845 -1 13 8 17C5.94053 18.398 3.48716 19.099 1 19C10 24 21 19 21 7.50005C20.9991 7.2215 20.9723 6.94364 20.92 6.67005C21.9406 5.66354 22.6608 4.39276 23 3.00005Z"
+                    stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+
+        </div>
+        <button class="header_menu" id="menu">
+            <img src="./img/menu.svg" alt="">
+        </button>
+
+        <div class="header_burger" id="burger">
+            <button class="burger_close" id="closeBurger">✕</button>
+            <nav class="header_burger--nav">
+                <a class="header_burger--nav--link" href="#">Home</a>
+                <a class="header_burger--nav--link" href="#made">How it’s made?</a>
+                <a class="header_burger--nav--link" href="#products">Our products</a>
+                <a class="header_burger--nav--link" href="#top">Top sellers</a>
+                <a class="header_burger--nav--link" href="#chocolate">Chocolate is loved</a>
+            </nav>
+            <div class="header_burger--content">
+                <svg class="header_wrapper--svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path class="header_wrapper--svg--path"
+                        d="M17 2H7C4.23858 2 2 4.23858 2 7V17C2 19.7614 4.23858 22 7 22H17C19.7614 22 22 19.7614 22 17V7C22 4.23858 19.7614 2 17 2Z"
+                        stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path class="header_wrapper--svg--path"
+                        d="M16 11.3701C16.1234 12.2023 15.9813 13.0523 15.5938 13.7991C15.2063 14.5459 14.5931 15.1515 13.8416 15.5297C13.0901 15.908 12.2384 16.0397 11.4078 15.906C10.5771 15.7723 9.80976 15.3801 9.21484 14.7852C8.61991 14.1903 8.22773 13.4229 8.09406 12.5923C7.9604 11.7616 8.09206 10.91 8.47032 10.1584C8.84858 9.40691 9.45418 8.7938 10.201 8.4063C10.9478 8.0188 11.7978 7.87665 12.63 8.00006C13.4789 8.12594 14.2648 8.52152 14.8717 9.12836C15.4785 9.73521 15.8741 10.5211 16 11.3701Z"
+                        stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path class="header_wrapper--svg--path"
+                        d="M16 11.3701C16.1234 12.2023 15.9813 13.0523 15.5938 13.7991C15.2063 14.5459 14.5931 15.1515 13.8416 15.5297C13.0901 15.908 12.2384 16.0397 11.4078 15.906C10.5771 15.7723 9.80976 15.3801 9.21484 14.7852C8.61991 14.1903 8.22773 13.4229 8.09406 12.5923C7.9604 11.7616 8.09206 10.91 8.47032 10.1584C8.84858 9.40691 9.45418 8.7938 10.201 8.4063C10.9478 8.0188 11.7978 7.87665 12.63 8.00006C13.4789 8.12594 14.2648 8.52152 14.8717 9.12836C15.4785 9.73521 15.8741 10.5211 16 11.3701Z"
+                        stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path class="header_wrapper--svg--path" d="M17.5 6.5H17.51" stroke="white" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                    <path class="header_wrapper--svg--path" d="M17.5 6.5H17.51" stroke="white" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+
+                <svg class="header_wrapper--svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path class="header_wrapper--svg--path"
+                        d="M23 3.00005C22.0424 3.67552 20.9821 4.19216 19.86 4.53005C19.2577 3.83756 18.4573 3.34674 17.567 3.12397C16.6767 2.90121 15.7395 2.95724 14.8821 3.2845C14.0247 3.61176 13.2884 4.19445 12.773 4.95376C12.2575 5.71308 11.9877 6.61238 12 7.53005V8.53005C10.2426 8.57561 8.50127 8.18586 6.93101 7.39549C5.36074 6.60513 3.51032 4.72313 2.5 3.2845C2.5 3.2845 -1 13 8 17C5.94053 18.398 3.48716 19.099 1 19C10 24 21 19 21 7.50005C20.9991 7.2215 20.9723 6.94364 20.92 6.67005C21.9406 5.66354 22.6608 4.39276 23 3.00005Z"
+                        stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+
+            </div>
+        </div>
+
+    </header>
+    <main>
+        <section class="chocolate">
+            <div class="chocolate_page">
+                <div class="chocolate_page--line">
+                </div>
+                <div class="chocolate_page--div">
+                    <div class="chocolate_page--content">
+                        <h3 class="chocolate_page--content--title">
+                            Treat yourself or a loved one to
+                            our finest ingredients for a moment
+                            of pure delight!
+                        </h3>
+                        <div class="chocolate_page--content--wrapper">
+                            <button class="chocolate_page--content--wrapper--buy">Buy now</button>
+                            <button class="chocolate_page--content--wrapper--how">
+                                How it’s made
+                            </button>
+                        </div>
+                    </div>
+                    <div class="chocolate_page--wrapper">
+                        <p class="chocolate_page--wrapper--text">
+                            scroll down
+                        </p>
+                        <button class="chocolate_page--wrapper--btn">
+                            <svg width="38" height="38" viewBox="0 0 38 38" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <ellipse cx="19" cy="19" rx="19" ry="19" transform="matrix(0 1 1 0 0 0)" fill="white" />
+                                <path
+                                    d="M19.6508 20.2834C19.5655 20.3693 19.4642 20.4375 19.3525 20.484C19.2407 20.5306 19.1209 20.5545 18.9999 20.5545C18.8789 20.5545 18.7591 20.5306 18.6474 20.484C18.5357 20.4375 18.4343 20.3693 18.3491 20.2834L14.1507 16.0759C14.0655 15.99 13.9641 15.9218 13.8524 15.8752C13.7407 15.8287 13.6209 15.8047 13.4999 15.8047C13.3789 15.8047 13.2591 15.8287 13.1474 15.8752C13.0357 15.9218 12.9343 15.99 12.8491 16.0759C12.6783 16.2476 12.5825 16.48 12.5825 16.7221C12.5825 16.9643 12.6783 17.1966 12.8491 17.3684L17.0566 21.5759C17.5722 22.0909 18.2712 22.3801 18.9999 22.3801C19.7287 22.3801 20.4276 22.0909 20.9433 21.5759L25.1508 17.3684C25.3201 17.1976 25.4156 16.9672 25.4166 16.7267C25.4173 16.6061 25.3942 16.4865 25.3486 16.3748C25.3029 16.2631 25.2357 16.1615 25.1508 16.0759C25.0655 15.99 24.9642 15.9218 24.8525 15.8752C24.7408 15.8287 24.6209 15.8047 24.4999 15.8047C24.3789 15.8047 24.2591 15.8287 24.1474 15.8752C24.0357 15.9218 23.9343 15.99 23.8491 16.0759L19.6508 20.2834Z"
+                                    fill="#FD9222" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="plus">
+            <div class="plus_content">
+                <div class="plus_page">
+                    <div class="plus_page--card">
+                        <img src="./img/icons.png" alt="">
+                        <h3 class="plus_page--card--title">Unsurpassed taste</h3>
+                        <p class="plus_page--card--text">
+                            Crafted with the finest quality cocoa beans and a dedication to
+                            perfection, each bite is a decadent experience that
+                            simply cannot be matched. Savor the richness and complexity of our Unsurpassed Taste and
+                            discover a new level of
+                            chocolate bliss.
+                        </p>
+                    </div>
+                    <div class="plus_page--line"></div>
+                    <div class="plus_page--card">
+                        <img src="./img/icons-2.png" alt="">
+                        <h3 class="plus_page--card--title">Affordable price</h3>
+                        <p class="plus_page--card--text">
+                            Indulge in high-quality chocolate without breaking the bank with Simply Chocolate's
+                            selection of
+                            affordable treats.
+                            Enjoy mouth-watering truffles and velvety chocolate bars without sacrificing taste or
+                            quality.
+                            Browse our selection and
+                            indulge in affordable luxury today.
+                        </p>
+                    </div>
+                    <div class="plus_page--line"></div>
+                    <div class="plus_page--card">
+                        <img src="./img/icons-3.png" alt="">
+                        <h3 class="plus_page--card--title">Own production</h3>
+                        <p class="plus_page--card--text">
+                            We take pride in our own production process, ensuring that every step is carefully crafted
+                            to
+                            perfection. From selecting
+                            the finest ingredients to handcrafting each piece, our attention to detail is evident in
+                            every
+                            bite.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="taste">
+            <h3 class="taste_title">
+                IT ALL ADDS UP TO ONE EXCEPTIONAL <span class="taste_span">TASTE</span> SENSATION
+            </h3>
+            <p class="taste_text">
+                At Simply Chocolate, we believe that the secret to exceptional chocolate is in the details. From the
+                sourcing of the
+                finest ingredients to the careful crafting of each individual piece, every step of our process adds up
+                to one
+                exceptional taste sensation.
+            </p>
+            <div class="taste_page">
+
+                <div class="taste_page--overlay">
+                    <div class="taste_page--chocolate">
+                        <div class="taste_page--img">
+                            <img src="./img/milk-chocolate.png" alt="">
+                        </div>
+                        <p class="taste_page--white--text">MILK CHOCOLATE</p>
+                    </div>
+                    <div class="taste_page--overlay--content">
+                        <div class="taste_page--overlay--content--wrapper">
+                            <h4 class="taste_page--overlay--content--wrapper--title">Milk chocolate</h4>
+                            <div class="taste_page--overlay--content--wrapper--div">
+                                <button class="taste_page--overlay--content--wrapper--div--taste">
+                                    chocolate
+                                </button>
+                                <button class="taste_page--overlay--content--wrapper--div--btn">
+                                    the benefits
+                                </button>
+                            </div>
+                            <p class="taste_page--overlay--content--wrapper--text">
+                                Milk chocolate is a solid chocolate confectionery containing cocoa, sugar and milk. It
+                                is the most consumed type of
+                                chocolate. Chocolate was originally sold and consumed as a beverage in pre-Columbian
+                                times. Although four-fifths of all
+                                milk chocolate is sold in the United States and Europe, increasingly large amounts are
+                                consumed in China and Latin
+                                America.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="taste_page--overlay">
+                    <div class="taste_page--milk">
+                        <div class="taste_page--img">
+                            <img src="./img/milk.png" alt="">
+                        </div>
+                        <p class="taste_page--black">
+                            Milk
+                        </p>
+                    </div>
+                    <div class="taste_page--overlay--content">
+                        <div class="taste_page--overlay--content--wrapper">
+                            <h4 class="taste_page--overlay--content--wrapper--title">Milk</h4>
+                            <div class="taste_page--overlay--content--wrapper--div">
+                                <button class="taste_page--overlay--content--wrapper--div--taste">
+                                    milk
+                                </button>
+                                <button class="taste_page--overlay--content--wrapper--div--btn">
+                                    the benefits
+                                </button>
+                            </div>
+                            <p class="taste_page--overlay--content--wrapper--text">
+                                Milk is a white liquid food produced by the mammary glands of mammals. It is the primary
+                                source of nutrition for young
+                                mammals (including breastfed human infants) before they are able to digest solid
+                                food.Early-lactation milk, which is
+                                called colostrum, contains antibodies that strengthen the immune system, and thus
+                                reduces the risk of many diseases.
+                                Milk contains many nutrients, including protein and lactose.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="taste_page--overlay">
+                    <div class="taste_page--nuts">
+                        <div class="taste_page--img">
+                            <img src="./img/nuts.png" alt="">
+                        </div>
+                        <p class="taste_page--white--text">nuts</p>
+                    </div>
+                    <div class="taste_page--overlay--content">
+                        <div class="taste_page--overlay--content--wrapper">
+                            <h4 class="taste_page--overlay--content--wrapper--title">Nuts</h4>
+                            <div class="taste_page--overlay--content--wrapper--div">
+                                <button class="taste_page--overlay--content--wrapper--div--taste">
+                                    nuts
+                                </button>
+                                <button class="taste_page--overlay--content--wrapper--div--btn">
+                                    the benefits
+                                </button>
+                            </div>
+                            <p class="taste_page--overlay--content--wrapper--text">
+                                Almonds, pistachios, and walnuts are some types of nuts that contain healthy nutrients.
+                                When eaten as part of a
+                                nutrient-dense diet, these 9 nuts may offer benefits such as reducing your risk of heart
+                                disease. They’re a good source
+                                of fiber, healthy fats, and plant protein. Plus, they’re great on their own, paired with
+                                fruit, or added to dishes like
+                                salads, desserts, and grains.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="taste_page--overlay">
+                    <div class="taste_page--white">
+                        <div class="taste_page--img">
+                            <img src="./img/semi-sweet-chocolate.png" alt="">
+                        </div>
+                        <p class="taste_page--black">SEMI - SWEET CHOCOLATE</p>
+                    </div>
+                    <div class="taste_page--overlay--content">
+                        <div class="taste_page--overlay--content--wrapper">
+                            <h4 class="taste_page--overlay--content--wrapper--title">semi - sweet chocolate</h4>
+                            <div class="taste_page--overlay--content--wrapper--div">
+                                <button class="taste_page--overlay--content--wrapper--div--taste">
+                                    sweet chocolate
+                                </button>
+                                <button class="taste_page--overlay--content--wrapper--div--btn">
+                                    the benefits
+                                </button>
+                            </div>
+                            <p class="taste_page--overlay--content--wrapper--text">
+                                Semi-sweet chocolate has a cocoa solid content of 35 to 65%. One of the best ways to
+                                gain an understanding of this type
+                                of chocolate is to compare it to a different type of chocolate. Semisweet is darker than
+                                milk chocolate. In a taste
+                                comparison, it has a slightly bitter taste whereas milk chocolate is sweeter and more
+                                mellow. This delectable flavor of
+                                chocolate is very versatile.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+        </section>
+        <section id="made" class="made">
+            <h3 class="made_title">
+                hOW IT’S <span class="made_span">made?</span>
+            </h3>
+            <div class="made_page">
+                <div class="made_page--wrapper">
+                    <img src="./img/Made-png.png" alt="">
+                </div>
+                <div class="made_page--content">
+                    <h3 class="made_page--content--title">Try our chocolates today and discover the perfect balance of
+                        flavor</h3>
+                    <ul class="made_page--content--list">
+                        <li class="made_page--content--list--item">
+                            Heat the milk in a saucepan without bringing it to a
+                            boil. Add sugar and cocoa powder.
+                        </li>
+                        <li class="made_page--content--list--item">
+                            At the same time, prepare a water bath. Melt the butter on it.
+                        </li>
+                        <li class="made_page--content--list--item">
+                            "Mix" the milk mixture and already liquid butter. Mix thoroughly with a silicone spatula so
+                            that the mass becomes
+                            uniform and silky.
+                        </li>
+                        <li class="made_page--content--list--item">
+                            Heat the mixture over low heat, letting it barely boil.
+                        </li>
+                        <li class="made_page--content--list--item">
+                            Pour the chocolate into special containers (can be replaced with ice molds). Allow to cool
+                            and harden.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="made_line"></div>
+        </section>
+        <section id="products" class="products">
+            <h3 class="products_title">
+                Our <span class="products_span">pRODUCTS</span>
+            </h3>
+            <div class="products_slider">
+                <div class="products_slider_window">
+                    <div class="products_slider_track" id="track">
+
+                        <div class="products_slider--card">
+                            <img src="./img/orange.png" alt="">
+                            <h4 class="products_slider--card--title">orange</h4>
+                            <p class="products_slider--card--text">Dark chocolate</p>
+                            <button class="products_slider--card--btn">45 UAH</button>
+                        </div>
+                        <div class="products_slider--card">
+                            <img src="./img/apple.png" alt="">
+                            <h4 class="products_slider--card--title">APPLE&CRANBERRY</h4>
+                            <p class="products_slider--card--text">Milk chocolate</p>
+                            <button class="products_slider--card--btn">50 UAH</button>
+                        </div>
+                        <div class="products_slider--card">
+                            <img src="./img/sea-salt.png" alt="">
+                            <h4 class="products_slider--card--title">lime&sea salt</h4>
+                            <p class="products_slider--card--text">Dark chocolate</p>
+                            <button class="products_slider--card--btn">66 UAH</button>
+                        </div>
+                        <div class="products_slider--card">
+                            <img src="./img/pineapple.png" alt="">
+                            <h4 class="products_slider--card--title">pineapple</h4>
+                            <p class="products_slider--card--text">Dark chocolate</p>
+                            <button class="products_slider--card--btn">54 UAH</button>
+                        </div>
+                        <div class="products_slider--card">
+                            <img src="./img/classic.png" alt="">
+                            <h4 class="products_slider--card--title">Classic</h4>
+                            <p class="products_slider--card--text">Milk chocolate</p>
+                            <button class="products_slider--card--btn">45 UAH</button>
+                        </div>
+                        <div class="products_slider--card">
+                            <img src="./img/honey.png" alt="">
+                            <h4 class="products_slider--card--title">honey</h4>
+                            <p class="products_slider--card--text">Milk chocolate</p>
+                            <button class="products_slider--card--btn">50 UAH</button>
+                        </div>
+                        <div class="products_slider--card">
+                            <img src="./img/fruits.png" alt="">
+                            <h4 class="products_slider--card--title">Roasted fruits</h4>
+                            <p class="products_slider--card--text">Dark chocolate</p>
+                            <button class="products_slider--card--btn">66 UAH</button>
+                        </div>
+                        <div class="products_slider--card">
+                            <img src="./img/white-chocolate.png" alt="">
+                            <h4 class="products_slider--card--title">Classic</h4>
+                            <p class="products_slider--card--text">White chocolate</p>
+                            <button class="products_slider--card--btn">54 UAH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products_dots" id="dots"></div>
+
+            </div>
+        </section>
+        <section id="top" class="top">
+            <h3 class="top_title">
+                <span class="top_span">tOp</span> Sellers
+            </h3>
+            <div class="top_page">
+                <div class="top_page--content">
+                    <div class="top_page--content--card">
+                        <img src="./img/top-img1.png" alt="">
+                        <p class="top_page--content--card--text">
+                            Crazy enough chocolate originates from a bean just like the coffee bean called Cacao. Cacao
+                            has
+                            been around for
+                            thousands of years and was first discovered by the Native American tribe called the Mayans.
+                        </p>
+                    </div>
+                    <div class="top_page--content--card">
+                        <img src="./img/top-img2.png" alt="">
+                        <button id="menu" class="openModal top_page--content--card--btn">
+                            Buy now
+                        </button>
+                    </div>
+                    <div class="top_page--content--card3">
+                        <img src="./img/top-img3.png" alt="">
+                    </div>
+                </div>
+                <div class="top_page--wrapper">
+                    <p class="top_page--wrapper--text">
+                        Crazy enough chocolate originates from a bean just like the coffee bean called Cacao. Cacao has
+                        been around for
+                        thousands of years and was first discovered by the Native American tribe called the Mayans.
+                    </p>
+                    <button class="openModal top_page--wrapper--btn">
+                        Buy now
+                    </button>
+                </div>
+            </div>
+        </section>
+        <div class="top_menu" id="modal">
+            <div class="top_menu--wrapper">
+                <div class="top_menu--wrapper--div">
+                    <p id="closeModal" class="top_menu--close">&times;</p>
+                    <div class="top_menu--wrapper--div">
+                        <h3 class="top_menu--wrapper--div--title">
+                            <span class="top_menu--wrapper--div--span">bUY</span> nOW
+                        </h3>
+                        <div class="top_menu--wrapper--div--buy">
+                            <div class="top_menu--wrapper--div--buy--card">
+                                <img src="./img/modal-img.png" alt="">
+                                <button class="top_menu--wrapper--div--buy--card--btn">100 g</button>
+                            </div>
+                            <div class="top_menu--wrapper--div--buy--card">
+                                <img src="./img/modal-img2.png" alt="">
+                                <button class="top_menu--wrapper--div--buy--card--btn">200 g</button>
+                            </div>
+                            <div class="top_menu--wrapper--div--buy--card">
+                                <img src="./img/modal-img3.png" alt="">
+                                <button class="top_menu--wrapper--div--buy--card--btn"> 300 g</button>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="top_menu--wrapper--div--form" action="">
+                        <label class="top_menu--wrapper--div--form--label" for="">Personal information</label>
+                        <div class="top_menu--wrapper--div--form--content">
+                            <input class="top_menu--wrapper--div--form--content--input" placeholder="Name" required
+                                type="text">
+                            <input class="top_menu--wrapper--div--form--content--input" placeholder="Surname" required
+                                type="text">
+                        </div>
+                        <label class="top_menu--wrapper--div--form--label" for="Email">Email</label>
+                        <input required class="top_menu--wrapper--div--form--input" type="email" name=""
+                            placeholder="Enter your email" id="Email">
+                        <label class="top_menu--wrapper--div--form--label" for="phone">Phone number</label>
+                        <div class="top_menu--wrapper--div--form--phone">
+                            <div class="top_menu--wrapper--div--form--phone--country">
+                                <div class="top_menu--wrapper--div--form--phone--country--img">
+                                </div>
+                                <p class="top_menu--wrapper--div--form--phone--country--text">+380</p>
+                            </div>
+                            <div class="top_menu--wrapper--div--form--phone--line"></div>
+                            <input required class="top_menu--wrapper--div--form--phone--input"
+                                placeholder="Phone number" id="phone">
+                        </div>
+                        <label class="top_menu--wrapper--div--form--label" for="card">Card number</label>
+                        <div class="top_menu--wrapper--div--form--card">
+                            <input required placeholder="Enter  card" class="top_menu--wrapper--div--form--card--input"
+                                type="text">
+                            <img src="./img/card-img.png" alt="">
+                        </div>
+                        <label class="top_menu--wrapper--div--form--label" for="text">Comment</label>
+                        <textarea placeholder="Enter text" class="top_menu--wrapper--div--form--textarea" name="text"
+                            id="text"></textarea>
+                        <button class="top_menu--wrapper--div--form--btn">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <section id="chocolate" class="review">
+            <h3 class="review_title"> <span class="review_span">chocolate</span> is loved</h3>
+            <div class="review_page">
+                <div class="review_slider">
+                    <div class="review_page--content" id="reviewTrack">
+
+                        <div class="review_page--content--card">
+                            <img class="review_page--content--card--img" src="./img/Review-img1.png" alt="">
+                            <h3 class="review_page--content--card--title">
+                                Victoria Dobrzhanska
+                            </h3>
+                            <p class="review_page--content--card--text">
+                                I love this chocolate bar. Perfect combination of light crispy wafer, covered in a
+                                thin
+                                layer chocolate.
+                            </p>
+                        </div>
+                        <div class="review_page--content--card">
+                            <img class="review_page--content--card--img" src="./img/Review-img2.png" alt="">
+                            <h3 class="review_page--content--card--title">
+                                Nazar Babenko
+                            </h3>
+                            <p class="review_page--content--card--text">
+                                This chocolate confection is a delight! A delight! The wafer is light and crisp, the
+                                hazelnut cream is smooth, and the
+                                chocolate is good.
+                            </p>
+                        </div>
+                        <div class="review_page--content--card">
+                            <img class="review_page--content--card--img" src="./img/Review-img3.png" alt="">
+                            <h3 class="review_page--content--card--title">
+                                Olena Kampusch
+                            </h3>
+                            <p class="review_page--content--card--text">
+                                Chocolate is a family favourite treat. Love the delicious smooth chocolate and the
+                                creaminess inside. The wafer is soft
+                                but crunchy.
+                            </p>
+                        </div>
+                        <div class="review_page--content--card">
+                            <img class="review_page--content--card--img" src="./img/Review-img4.png" alt="">
+                            <h3 class="review_page--content--card--title">
+                                Natalia Sus
+                            </h3>
+                            <p class="review_page--content--card--text">
+                                The chocolate assortment was delicious. Both dark and milk chocolate pieces were
+                                smooth
+                                and
+                                just right on the sweetness
+                                level.
+                            </p>
+                        </div>
+                        <div class="review_page--content--card">
+                            <img class="review_page--content--card--img" src="./img/Review-img5.png" alt="">
+                            <h3 class="review_page--content--card--title">
+                                Danilo Nottingham
+                            </h3>
+                            <p class="review_page--content--card--text">
+                                This is delicious. It so rich and flavorful you don’t need to use as many. I love
+                                topping an
+                                apple with almond butter
+                                and these chips for a snack.
+                            </p>
+                        </div>
+                        <div class="review_page--content--card">
+                            <img class="review_page--content--card--img" src="./img/Review-img6.png" alt="">
+                            <h3 class="review_page--content--card--title">
+                                Irina Tydnyuk
+                            </h3>
+                            <p class="review_page--content--card--text">
+                                This is simply the best chocolate around, and I'm just thrilled to support a local
+                                company!
+                                Best local chocolate - world
+                                class :)
+                            </p>
+                        </div>
+                    </div>
+                    <div class="review_page--points">
+
+                    </div>
+                </div>
+            </div>
+            <button class="review_btn">Leave a review</button>
+        </section>
+        <section class="explore">
+            <div class="explore_page">
+                <h3 class="explore_page--title">
+                    exPLORE OUR NEW CHOCOLATE FIRST
+                </h3>
+                <p class="explore_page--text">
+                    From the velvety texture to the rich and complex flavor, our New Chocolate is a true indulgence
+                    that
+                    will leave you
+                    craving more. Made with only the finest ingredients and handcrafted with the utmost care, each
+                    piece
+                    is a work of art
+                    that is sure to please.
+                </p>
+                <button class="explore_page--btn">Subscribe</button>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer_top">
+            <h3 class="footer_top--title">
+                <span class="footer_top--span">Chocolate</span> a delicious cure for a bad day
+            </h3>
+            <div class="footer_top--content">
+                <div class="footer_top--content--div">
+                    <h4 class="footer_top--content--div--title">Contact us</h4>
+                    <div class="footer_top--content--div--wrapper">
+                        <p class="footer_top--content--div--wrapper--number">+380 (68) 443-94-26</p>
+                        <p class="footer_top--content--div--wrapper--text">simplychoc@gmail.com</p>
+                    </div>
+                </div>
+                <div class="footer_top--content--social">
+                    <img src="./img/instagram-footer.png" alt="">
+                    <img src="./img/twitter-footer.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <nav class="footer_bottom--nav">
+                <a class="footer_bottom--nav--link" href="#">Home</a>
+                <a class="footer_bottom--nav--link" href="#made">How it’s made?</a>
+                <a class="footer_bottom--nav--link" href="#products">Our products</a>
+                <a class="footer_bottom--nav--link" href="#top">Top sellers</a>
+                <a class="footer_bottom--nav--link" href="#chocolate">Chocolate is loved</a>
+            </nav>
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>

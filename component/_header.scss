@@ -1,0 +1,151 @@
+.header {
+    max-width: 1166px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 24px;
+    padding-bottom: 32px;
+    justify-content: space-between;
+    align-items: center;
+
+    &_menu {
+        text-decoration: none;
+        background: none;
+        border: none;
+        display: none;
+    }
+
+    &_burger {
+        display: none;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 260px;
+        height: 100%;
+        z-index: 100;
+        padding: 20px;
+        background: #1E1823;
+        transition: 0.3s;
+
+        &--nav {
+            padding-top: 156px;
+            padding-bottom: 524px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+
+            &--link {
+                font-family: Montserrat;
+                font-weight: 500;
+                font-size: 14px;
+                color: #fff;
+                line-height: 16px;
+                letter-spacing: -2%;
+                text-decoration: none;
+                vertical-align: middle;
+                position: relative;
+                display: inline-block;
+
+                &::after {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    bottom: -8px;
+                    width: 0;
+                    height: 2px;
+                    background: #FD9222;
+                    transition: width 300ms ease;
+                }
+
+                &:hover {
+                    color: #FD9222;
+                    width: fit-content;
+                    transition: 300ms ease;
+
+                    &::after {
+                        width: 100%;
+                    }
+                }
+            }
+
+
+        }
+
+        &--content {
+            padding-bottom: 24px;
+            max-width: 64px;
+            display: flex;
+            justify-content: space-between;
+        }
+    }
+
+
+    &_logo {
+        max-width: 214px;
+        width: 100%;
+        height: auto;
+    }
+
+    &_nav {
+        max-width: 532px;
+        width: 100%;
+        justify-content: space-between;
+        display: flex;
+
+        &--link {
+            font-family: Montserrat;
+            font-weight: 500;
+            font-size: 14px;
+            color: #111111;
+            text-decoration: none;
+            line-height: 16px;
+            letter-spacing: -2%;
+            vertical-align: middle;
+
+            &:hover {
+                color: #FD9222;
+                transition: 300ms ease;
+            }
+        }
+    }
+
+    &_wrapper {
+        max-width: 66px;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+
+        &--svg {
+
+            &:hover {
+
+                path {
+                    stroke: #FD9222;
+                    transition: 300ms ease;
+                }
+            }
+        }
+    }
+}
+
+.burger_close {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    position: absolute;
+    max-height: 13px;
+    max-width: 13px;
+    top: 15px;
+    right: 15px;
+    font-size: 13px;
+    color: #fff;
+
+    &:hover {
+        font-size: 17px;
+        color: #FD9222;
+        transition: 300ms ease;
+    }
+}
